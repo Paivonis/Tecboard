@@ -80,20 +80,58 @@ img{
         width: 550px;
     }
 }
-@media(max-width: 375px){
-    header img{
-        margin: 32px 0 0 16 px;
-}
-h1 {
-    font-size: 40px;
-}   
-p {
-        font-size: 20px;   
-        width: 340px;
+    @media(max-width: 375px){
+        header img{
+            margin: 32px 0 0 16 px;
     }
-    section img 
-    {
-        width: 340px;
-        height: 230px   ;
+    h1 {
+        font-size: 40px;
+    }   
+    p {
+            font-size: 20px;   
+            width: 340px;
+        }
+        section img 
+        {
+            width: 340px;
+            height: 230px   ;
+        }
+}
+/* Ajustei para 480px para cobrir o Edge 40 (412px) e iPhones Plus/Max */
+@media (max-width: 480px) { 
+    header {
+        text-align: center; /* Centraliza o conteúdo do header */
+    }
+
+    header img {
+        margin: 32px auto 0; /* O 'auto' centraliza a imagem horizontalmente */
+        display: block;      /* Necessário para o 'auto' funcionar */
+    }
+
+    h1 {
+        font-size: 32px;    /* Reduzi um pouco para não quebrar linha no Edge 40 */
+        text-align: center;
+        margin: 20px 0;
+    }
+
+    p {
+        font-size: 18px;
+        width: 90%;         /* Em vez de 340px, usa 90% da largura do ecrã */
+        max-width: 412px;   /* Não passa da largura do Edge 40 */
+        margin: 0 auto;     /* Centraliza o bloco de texto */
+        text-align: center; /* Centraliza as linhas de texto */
+    }
+
+    section {
+        display: flex;
+        flex-direction: column;
+        align-items: center; /* Centraliza tudo dentro da seção */
+    }
+
+    section img {
+        width: 90%;         /* Ajusta-se a qualquer telemóvel */
+        max-width: 340px;   /* Mantém o tamanho que pretendia se houver espaço */
+        height: auto;       /* Mantém a proporção sem achatar a imagem */
+        border-radius: 8px; /* Opcional: fica bem em mobile */
     }
 }
